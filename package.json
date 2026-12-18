@@ -1,0 +1,17 @@
+{
+  "name": "@velocour/mcp",
+  "version": "1.0.0",
+  "mcpName": "com.velocour/velocour",
+  "description": "The Velocour MCP stdio adapter for your scoped courier-dispatch API key.",
+  "bin": { "velocour-mcp": "bin/velocour-mcp.js" },
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "files": ["bin/", "lib/", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "repository": "github:nextauralabs/velocour-mcp",
+  "homepage": "https://velocour.com/docs/mcp",
+  "keywords": ["mcp", "courier", "dispatch", "delivery", "velocour"],
+  "dependencies": { "@modelcontextprotocol/sdk": "1.32.3" },
+  "publishConfig": { "access": "public" }
+}
